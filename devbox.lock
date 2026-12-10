@@ -65,51 +65,56 @@
         }
       }
     },
-    "docker@latest": {
-      "last_modified": "2025-01-16T05:04:52Z",
-      "resolved": "github:NixOS/nixpkgs/ae06b9c2d83cb5c8b12d7d0e32692e93d1379713#docker",
+    "docker@29.10.1": {
+      "last_modified": "2026-12-08T14:15:20Z",
+      "resolved": "github:NixOS/nixpkgs/9215894a320ddc5c43b6bae70a5aee66b7fe061a#docker",
       "source": "devbox-search",
-      "version": "27.5.0",
+      "version": "29.10.1",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/df724zgbb3fqpgdm0r88nfl52g3m91pj-docker-27.5.0",
+              "path": "/nix/store/0afq1k81wdwpfgc05awv5a73vaj192wk-docker-29.10.1",
+              "default": true
+            },
+            {
+              "name": "man",
+              "path": "/nix/store/r7i3kmsrzjc192nqs2yy956rj1lsbzg1-docker-29.10.1-man",
               "default": true
             }
           ],
-          "store_path": "/nix/store/df724zgbb3fqpgdm0r88nfl52g3m91pj-docker-27.5.0"
+          "store_path": "/nix/store/0afq1k81wdwpfgc05awv5a73vaj192wk-docker-29.10.1"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/myrxd1yfgkjfm93s9c4mhwmj7w9gk9yz-docker-27.5.0",
+              "path": "/nix/store/4g7pxmd95660s7vg0r80z47k5vx1h59h-docker-29.10.1",
               "default": true
-            }
-          ],
-          "store_path": "/nix/store/myrxd1yfgkjfm93s9c4mhwmj7w9gk9yz-docker-27.5.0"
-        },
-        "x86_64-darwin": {
-          "outputs": [
+            },
             {
-              "name": "out",
-              "path": "/nix/store/r38v3nm4p5myrwmr1x5ia7xqqs9q6dgm-docker-27.5.0",
+              "name": "man",
+              "path": "/nix/store/p4vjzj4fn7xg6cbw54msp8mc93p4bwyl-docker-29.10.1-man",
               "default": true
             }
           ],
-          "store_path": "/nix/store/r38v3nm4p5myrwmr1x5ia7xqqs9q6dgm-docker-27.5.0"
+          "store_path": "/nix/store/4g7pxmd95660s7vg0r80z47k5vx1h59h-docker-29.10.1"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/x0fj609dyh29chy2c5shg1y52nmaq7ja-docker-27.5.0",
+              "path": "/nix/store/g4ild7qbjmcy0q4189z60cz678r6ghh5-docker-29.10.1",
+              "default": true
+            },
+            {
+              "name": "man",
+              "path": "/nix/store/zv363z2wrkh9xbrqb1dilc559cr9a8p4-docker-29.10.1-man",
               "default": true
             }
           ],
-          "store_path": "/nix/store/x0fj609dyh29chy2c5shg1y52nmaq7ja-docker-27.5.0"
+          "store_path": "/nix/store/g4ild7qbjmcy0q4189z60cz678r6ghh5-docker-29.10.1"
         }
       }
     },
